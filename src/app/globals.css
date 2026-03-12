@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f8fafc;
+  --foreground: #111827;
+  --primary: #111827;
+  --primary-foreground: #f8fafc;
+  --accent: #f97316;
+  --accent-foreground: #ffffff;
+  --secondary: #2563eb;
+  --secondary-foreground: #ffffff;
+  --muted: #6b7280;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-1200 mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply bg-accent text-accent-foreground px-6 py-3 rounded-md font-bold transition-all hover:bg-accent/90 active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-secondary-foreground px-6 py-3 rounded-md font-bold transition-all hover:bg-secondary/90 active:scale-95;
+  }
+
+  .btn-outline {
+    @apply border-2 border-primary text-primary px-6 py-3 rounded-md font-bold transition-all hover:bg-primary hover:text-primary-foreground active:scale-95;
+  }
+}
